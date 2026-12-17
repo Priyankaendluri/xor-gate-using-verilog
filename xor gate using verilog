@@ -1,0 +1,7 @@
+module xor_gate(
+    input A,
+    input B,
+    output y
+);
+xor(y,A,B);
+endmodule
